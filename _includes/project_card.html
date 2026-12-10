@@ -13,6 +13,7 @@
                 {% case project.status %}
                     {% when "WIP" %}{% assign status_class = "bg-warning text-dark" %}
                     {% when "Active" %}{% assign status_class = "bg-info text-dark" %}
+                    {% when "Archived" %}{% assign status_class = "border text-muted" %}
                     {% else %}{% assign status_class = "bg-success" %}
                 {% endcase %}
                 <span class="badge {{ status_class }} mt-2">{{ project.status }}</span>

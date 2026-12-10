@@ -16,7 +16,7 @@ timezone:
 
 title: "Aadhar Kumar" # the main title
 
-tagline: "Personal portfolio" # it will display as the sub-title
+tagline: "Backend Engineer" # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
   This site is a personal portfolio to showcase my work 
@@ -27,9 +27,6 @@ url: "https://yuyi-hao.github.io"
 
 github:
   username: yuyi-hao # change to your github username
-
-twitter:
-  username: twitter_username # change to your twitter username
 
 social:
   # Change to your full name.
@@ -43,6 +40,7 @@ social:
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     - https://www.linkedin.com/in/aadhar-kumar-27759225a
+    - https://leetcode.com/u/yuyi_hao
 
 # Site Verification Settings
 webmaster_verifications:

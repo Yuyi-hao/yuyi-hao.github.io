@@ -1,7 +1,7 @@
 ---
 layout: default
 # Index page
-title: home
+title: Backend Engineer
 permalink: /
 ---
 
@@ -23,18 +23,69 @@ permalink: /
 <section class="hero">
   <h1>Aadhar Kumar</h1>
 
-  <h2>Backend / Software Engineer</h2>
+  <h2>Backend Engineer: Python · Django · PostgreSQL</h2>
 
-  <p>
-    I build backend systems and developer-focused applications
-    with Python, Django, FastAPI, PostgreSQL, and Docker.
+  <p class="lead">
+    2.8 years building production APIs. Open to backend roles in Pune,
+    Bengaluru, NCR or remote. Immediate joiner.
   </p>
 
-  <div class="links">
-    <a href="https://github.com/yuyi-hao">GitHub</a>
-    <a href="https://www.linkedin.com/in/aadhar-kumar-27759225a/">LinkedIn</a>
-    <a href="mailto:aadhar.kumar.id@gmail.com">Email</a>
+  <div class="d-flex flex-wrap gap-2 my-3">
+    <a class="btn btn-primary" href="{{ '/assets/resume-aadhar-kumar.pdf' | relative_url }}" download>
+      <i class="fas fa-file-arrow-down me-1"></i> Resume (PDF)
+    </a>
+    <a class="btn btn-outline-secondary" href="mailto:{{ site.social.email }}">
+      <i class="fas fa-envelope me-1"></i> Email
+    </a>
+    <a class="btn btn-outline-secondary" href="https://github.com/yuyi-hao" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-github me-1"></i> GitHub
+    </a>
+    <a class="btn btn-outline-secondary" href="https://leetcode.com/u/yuyi_hao" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-code me-1"></i> LeetCode
+    </a>
+    <a class="btn btn-outline-secondary" href="https://www.linkedin.com/in/aadhar-kumar-27759225a/" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-linkedin me-1"></i> LinkedIn
+    </a>
   </div>
+</section>
+
+<hr />
+
+<section>
+  <h2>Experience</h2>
+
+  <h3 class="h5 mb-1">Full Stack Developer (Backend Focus): Neenopal (Mokkup)</h3>
+  <p class="text-muted small mb-2">2024–present</p>
+
+  <ul>
+    <li>
+      Build and maintain the Django/DRF backend for Mokkup's dashboard and
+      auth/billing services: 40+ APIs serving 20k+ users.
+    </li>
+    <li>
+      Billing and access control: team subscriptions, licences, refunds with
+      proration, Stripe webhooks, and workspaces with roles and permissions.
+    </li>
+    <li>
+      Celery/Redis background jobs, PostgreSQL query tuning, and deployment
+      with Docker on AWS EC2 and S3.
+    </li>
+  </ul>
+</section>
+
+<hr />
+
+<section>
+  <h2>Education &amp; Achievements</h2>
+
+  <ul>
+    <li><strong>NIT Delhi</strong>, B.Tech Computer Science and Engineering, 2024</li>
+    <li><strong>Employee of the Quarter</strong>, Neenopal (Jan–Apr 2026)</li>
+    <li>
+      <strong>LeetCode Knight</strong>, rating 1863
+      (<a href="https://leetcode.com/u/yuyi_hao" target="_blank" rel="noopener noreferrer">yuyi_hao</a>)
+    </li>
+  </ul>
 </section>
 
 <hr />
@@ -42,8 +93,8 @@ permalink: /
 <section>
   <h2>Selected Work</h2>
 
-  <!-- Featured projects come from _data/projects_list.yaml (entries with `featured: true`). -->
-  {% assign featured = site.data.projects_list | where: "featured", true %}
+  <!-- Cards come from _data/projects_list.yaml (entries with `featured: true`, ordered by `featured_order`). -->
+  {% assign featured = site.data.projects_list | where: "featured", true | sort: "featured_order" %}
   <div class="row row-cols-1 row-cols-lg-3 g-4 my-2">
     {% for project in featured limit: 3 %}
     <div class="col">
@@ -51,14 +102,20 @@ permalink: /
         <div class="card-body d-flex flex-column">
           <h3 class="h5 mt-0">{{ project.name }}</h3>
           <p class="text-muted">{{ project.description }}</p>
-          {% if project.stack %}
-          <p class="small"><strong>Stack:</strong> {{ project.stack }}</p>
-          {% endif %}
-          <div class="mt-auto">
-            {% if project.live_link != "" %}
-            <a href="{{ project.live_link }}" target="_blank" rel="noopener noreferrer" class="me-3">Live demo →</a>
+          <div class="mb-3">
+            {% for tech in project.stack %}
+            <span class="badge bg-secondary me-1 mb-1">{{ tech }}</span>
+            {% endfor %}
+          </div>
+          <div class="mt-auto d-flex flex-wrap gap-2">
+            {% if project.live_link and project.live_link != "" %}
+            <a href="{{ project.live_link }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+              <i class="fas fa-arrow-up-right-from-square me-1"></i> Live
+            </a>
             {% endif %}
-            <a href="{{ project.repo }}" target="_blank" rel="noopener noreferrer">Source →</a>
+            <a href="{{ project.repo }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary">
+              <i class="fab fa-github me-1"></i> Code
+            </a>
           </div>
         </div>
       </article>
@@ -68,62 +125,18 @@ permalink: /
 
   <p>
     <a href="{{ '/projects/' | relative_url }}">View all projects →</a>
-    &nbsp;·&nbsp;
-    <a href="{{ '/extensions/' | relative_url }}">Browser extensions →</a>
   </p>
 </section>
 
 <hr />
 
 <section>
-  <h2>Technical Skills</h2>
+  <h2>Skills</h2>
 
-  <h3>Backend</h3>
-  <p>
-    Python · Django · Django REST Framework · FastAPI
-  </p>
-
-  <h3>Languages</h3>
-  <p>
-    Python · C · JavaScript · SQL
-  </p>
-
-  <h3>Databases & Infrastructure</h3>
-  <p>
-    PostgreSQL · SQLite · Redis · Docker · AWS · Git
-  </p>
-</section>
-
-<hr />
-
-<section>
-  <h2>About</h2>
-
-  <p>
-    I'm a backend-focused software engineer interested in building
-    reliable APIs, data-driven applications, and practical developer
-    tools.
-  </p>
-
-  <p>
-    My current focus is strengthening my backend engineering skills,
-    from application architecture and databases to systems and
-    infrastructure.
-  </p>
-</section>
-
-<hr />
-
-<section>
-  <h2>Let's connect</h2>
-
-  <p>
-    I'm currently open to backend and software engineering opportunities.
-  </p>
-
-  <div class="links">
-    <a href="https://github.com/yuyi-hao">GitHub</a>
-    <a href="https://www.linkedin.com/in/aadhar-kumar-27759225a/">LinkedIn</a>
-    <a href="mailto:yuyihao002@gmail.com">Email</a>
-  </div>
+  <ul>
+    <li><strong>Backend:</strong> Python · Django · DRF · FastAPI · Celery</li>
+    <li><strong>Data:</strong> PostgreSQL · MySQL · Redis · MongoDB</li>
+    <li><strong>Infra:</strong> Docker · AWS EC2/S3 · Nginx · Git</li>
+    <li><strong>Also:</strong> C · JavaScript · SQL</li>
+  </ul>
 </section>

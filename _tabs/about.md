@@ -4,25 +4,23 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-## About This Site
+I'm Aadhar Kumar, a backend engineer. I work as a Full Stack Developer (Backend Focus)
+at Neenopal on the Mokkup product, where since 2024 I've built the Django/DRF backend
+for the dashboard and auth/billing services: 40+ APIs serving 20k+ users.
 
-Welcome to my portfolio site!
+My day-to-day covers subscriptions and Stripe billing, roles and permissions,
+Celery/Redis background jobs, PostgreSQL tuning, and Docker deployments on AWS.
+I graduated in Computer Science and Engineering from NIT Delhi (2024).
 
-### Purpose of This Site
+I'm open to backend roles in Pune, Bengaluru, Delhi NCR or remote, and can join immediately.
 
-This site exists to showcase my whole identity in a single place. Think of it as a gallery of all the things I’ve put my energy and time into. It’s a place where creativity meets functionality, and where ideas are brought to life.
-
-### What You'll Find Here
-
-- **Projects:** A collection of my finished (and sometimes pending & unfinished) projects.
-- **Learning and Tricks:** Occasional posts about what I’m learning and little tricks I’ve picked up along the way. From tech tips to random hacks, it’s all here.
-- **Contact:** Want to get in touch? There’s a form for that. Whether you have a question, a comment, or just want to say hi, feel free to drop a message.
+**Contact:**
+[Email](mailto:{{ site.social.email }}) ·
+[LinkedIn](https://www.linkedin.com/in/aadhar-kumar-27759225a/){:target="_blank" rel="noopener noreferrer"} ·
+[GitHub](https://github.com/yuyi-hao){:target="_blank" rel="noopener noreferrer"} ·
+[LeetCode](https://leetcode.com/u/yuyi_hao){:target="_blank" rel="noopener noreferrer"} ·
+[Resume (PDF)]({{ '/assets/resume-aadhar-kumar.pdf' | relative_url }})
 
 <center>
   <img alt="wave gif" src="/assets/img/hi-wave.gif" />
 </center>
-
-Thanks for stopping by. Enjoy exploring the site!
-
-
-{: .prompt-tip }

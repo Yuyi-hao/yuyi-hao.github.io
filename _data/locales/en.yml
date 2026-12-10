@@ -1,0 +1,6 @@
+# Additions to Chirpy's built-in English locale (merged with the theme's en.yml).
+# Chirpy builds the <title> of tab pages from `tabs.<page title in lowercase>`,
+# so every tab whose name the theme doesn't know needs an entry here.
+tabs:
+  projects: Projects
+  extensions: Extensions
