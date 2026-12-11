@@ -19,7 +19,7 @@ I'm open to backend roles in Pune, Bengaluru, Delhi NCR or remote, and can join 
 [LinkedIn](https://www.linkedin.com/in/aadhar-kumar-27759225a/){:target="_blank" rel="noopener noreferrer"} ·
 [GitHub](https://github.com/yuyi-hao){:target="_blank" rel="noopener noreferrer"} ·
 [LeetCode](https://leetcode.com/u/yuyi_hao){:target="_blank" rel="noopener noreferrer"} ·
-[Resume (PDF)]({{ '/assets/resume-aadhar-kumar.pdf' | relative_url }})
+[Resume (PDF)](https://drive.google.com/file/d/1mBQs3eqnWqrkcLfZn_DFIMoFakd5aBay/view?usp=drive_link)
 
 <center>
   <img alt="wave gif" src="/assets/img/hi-wave.gif" />
